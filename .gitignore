@@ -1,0 +1,5 @@
+dataset/
+__pycache__/
+*.pyc
+diagnostic.py
+test_model.py
